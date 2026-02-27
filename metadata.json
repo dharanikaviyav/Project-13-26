@@ -1,0 +1,5 @@
+{
+  "name": "LangChain Agent Chat",
+  "description": "A chat interface for an intelligent AI agent using a LangChain-style ReAct prompt and Gemini 3.1 Pro with Google Search.",
+  "requestFramePermissions": []
+}
